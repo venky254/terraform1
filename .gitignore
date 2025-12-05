@@ -1,0 +1,7 @@
+.terraform
+.terraform.lock.hcl
+terraform.tfstate
+terrraform.tfstate.backup
+venkey-key
+venkey-key.pub
+terraform.tfstate.d
